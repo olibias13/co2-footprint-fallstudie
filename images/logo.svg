@@ -1,0 +1,10 @@
+<svg width="200" height="60" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="28" cy="30" r="22" fill="#2E7D32"/>
+  <path d="M 28 8 A 22 22 0 0 1 28 52" stroke="#ffffff" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <path d="M 6 30 L 50 30" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+  <path d="M 10 18 Q 28 26 46 18" stroke="#ffffff" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <path d="M 10 42 Q 28 34 46 42" stroke="#ffffff" stroke-width="1.5" fill="none" opacity="0.6"/>
+  <path d="M 40 14 C 48 10, 54 16, 50 24 C 46 22, 42 20, 40 14 Z" fill="#8BC34A"/>
+  <text x="60" y="27" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1a1a1a">CO2 Footprint</text>
+  <text x="60" y="45" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#2E7D32">Tracker</text>
+</svg>

@@ -1,0 +1,139 @@
+section {
+  scroll-margin-top: 80px;
+}
+
+:root {
+  --gruen-haupt: #4CAF50;
+  --gruen-dunkel: #2E7D32;
+  --gruen-hell: #F1F8F2;
+  --text-dunkel: #333333;
+  --text-sekundaer: #616161;
+}
+
+.navbar {
+  background-color: var(--gruen-hell) !important;
+}
+
+h2 {
+  color: var(--gruen-dunkel);
+  border-bottom: 2px solid var(--gruen-haupt);
+  padding-bottom: 8px;
+  margin-top: 40px;
+}
+
+h3 {
+  color: var(--text-dunkel);
+  font-size: 1.3rem;
+  margin-top: 20px;
+}
+
+.btn-primary {
+  background-color: var(--gruen-haupt) !important;
+  border-color: var(--gruen-haupt) !important;
+}
+
+.btn-primary:hover {
+  background-color: var(--gruen-dunkel) !important;
+  border-color: var(--gruen-dunkel) !important;
+}
+
+footer {
+  background-color: var(--gruen-dunkel) !important;
+}
+
+section {
+  padding: 40px 0;
+}
+
+#start {
+  background-color: var(--gruen-dunkel);
+  color: white;
+  padding: 60px 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+#start h1 {
+  color: white;
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+#start .lead {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 1.25rem;
+  margin-top: 10px;
+}
+
+#informationen {
+  background-color: var(--gruen-hell);
+  padding: 40px 30px;
+  border-radius: 8px;
+}
+
+#tabelle {
+  background-color: #ffffff;
+}
+
+#ueber-uns {
+  background-color: var(--gruen-hell);
+  padding: 40px 30px;
+  border-radius: 8px;
+}
+
+#kontakt {
+  background-color: var(--text-dunkel);
+  color: white;
+  padding: 40px 30px;
+  border-radius: 8px;
+}
+
+#kontakt h2 {
+  color: white;
+  border-bottom-color: var(--gruen-haupt);
+}
+
+#tabelle table thead {
+  background-color: var(--gruen-dunkel);
+  color: white;
+}
+
+#tabelle table thead th[data-sort] {
+  cursor: pointer;
+  user-select: none;
+}
+
+#tabelle table thead th[data-sort]:hover {
+  background-color: var(--gruen-haupt);
+}
+
+#tabelle table thead th[data-sort]::after {
+  content: " ⇅";
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+  background-color: var(--gruen-hell);
+}
+
+#tabelle input.form-control:focus {
+  border-color: var(--gruen-haupt);
+  box-shadow: 0 0 0 0.25rem rgba(76, 175, 80, 0.25);
+}
+
+@media (max-width: 576px) {
+  #start h1 {
+    font-size: 1.8rem;
+  }
+
+  #start .lead {
+    font-size: 1rem;
+  }
+
+  #start {
+    padding: 30px 15px;
+  }
+}

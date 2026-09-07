@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CO2 Footprint Tracker</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link href="style.css" rel="stylesheet" />
+    <link rel="icon" type="image/svg+xml" href="images/logo.svg" />
+  </head>
+
+  <body>
+    <nav class="navbar navbar-expand-lg navbar sticky-top bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#start">
+          <img
+            src="images/logo.svg"
+            alt="CO2 Footprint Tracker Logo"
+            height="40"
+          />
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="#start">Start</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#informationen"
+                >Allgemeine Informationen</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#tabelle">Tabelle</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#ueber-uns">Über uns</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#kontakt">Kontakt</a>
+            </li>
+          </ul>
+          <button id="rtl-toggle" class="btn btn-outline-secondary ms-3">
+            LTR/RTL
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <main class="container my-4">
+      <section id="start" class="text-center">
+        <h1 class="mb-3">CO2 Footprint Tracker</h1>
+        <p class="lead">
+          Transparenz über CO2-Emissionen weltweit führender Unternehmen
+        </p>
+      </section>
+
+      <section id="informationen" class="mb-4">
+        <h2>Allgemeine Informationen</h2>
+        <p>
+          Als Non-Profit-Organisation setzen wir uns für die Reduzierung von
+          CO2-Emissionen ein. Unser Ziel mit dieser website ist es, Transparenz
+          im Bezug auf CO2-Emissionen von Unternehmen zu schaffen und die
+          Öffentlichkeit über die Auswirkungen von CO2-Emissionen auf die Umwelt
+          zu informieren. Wir bieten eine umfassende Datenbank, die es
+          ermöglicht, die CO2-Emissionen verschiedener Unternehmen zu
+          vergleichen und fundierte Entscheidungen zu treffen.
+        </p>
+
+        <h3>Was bedeutet CO2-Emission?</h3>
+        <p>
+          CO2-Emissionen sind Treibhausgase, die durch menschliche Aktivitäten
+          wie Industrie, Verkehr und Energieerzeugung in die Atmosphäre
+          emittiert werden. Sie tragen zur globalen Erwärmung und Klimawandel
+          bei.
+        </p>
+
+        <h3>Woher kommen unsere Daten?</h3>
+        <p>
+          Unsere Daten stammen aus verschiedenen öffentlichen Quellen, darunter
+          Regierungsberichte, Unternehmensberichte und wissenschaftliche
+          Studien. Wir bemühen uns darum, die Informationen so aktuell und genau
+          wie möglich zu halten.
+        </p>
+      </section>
+
+      <section id="tabelle">
+        <h2>CO2-Emissionen Tabelle</h2>
+        <div class="row mb-3">
+          <div class="col-md-4">
+            <label for="filter-land" class="form-label"
+              >Nach Land filtern</label
+            >
+            <input
+              type="text"
+              id="filter-land"
+              class="form-control"
+              placeholder="z. B. Deutschland"
+            />
+          </div>
+          <div class="col-md-4">
+            <label for="filter-unternehmen" class="form-label"
+              >Nach Unternehmen filtern</label
+            >
+            <input
+              type="text"
+              id="filter-unternehmen"
+              class="form-control"
+              placeholder="z. B. Audi"
+            />
+          </div>
+          <div class="col-md-4">
+            <label for="filter-branche" class="form-label"
+              >Nach Branche filtern</label
+            >
+            <input
+              type="text"
+              id="filter-branche"
+              class="form-control"
+              placeholder="z. B. Automobil"
+            />
+          </div>
+        </div>
+        <div class="row mb-3">
+          <div class="col-12">
+            <button id="filter-button" class="btn btn-primary">Filtern</button>
+          </div>
+        </div>
+          <div class="table-responsive">
+        <table class="table table-striped table-hover">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col" data-sort="land">Land</th>
+              <th scope="col" data-sort="unternehmen">Unternehmen</th>
+              <th scope="col" data-sort="branche">Branche</th>
+              <th scope="col" data-sort="co2">CO2-Emissionen (t)</th>
+              <th scope="col" data-sort="jahr">Jahr</th>
+            </tr>
+          </thead>
+          <tbody id="co2-table-body">
+            <!-- Dynamische Zeilen werden hier eingefügt -->
+          </tbody>
+        </table>
+          </div>
+      </section>
+
+      <section id="ueber-uns">
+        <h2>Über uns</h2>
+        <p>
+          Wir sind eine Non-Profit-Organisation aus Deutschland, die sich für
+          den Umweltschutz und die Reduzierung von CO2-Emissionen einsetzt.
+          Unser Team besteht aus engagierten Fachleuten, die sich
+          leidenschaftlich für Nachhaltigkeit und Klimaschutz einsetzen. Wir
+          glauben daran, dass Transparenz und Information der Schlüssel zu einer
+          nachhaltigeren Zukunft sind.
+        </p>
+      </section>
+
+      <section id="kontakt">
+        <h2>Kontakt</h2>
+        <p>
+          <strong>E-Mail:</strong> kontakt@co2footprint-tracker.org<br />
+          <strong>Telefon:</strong> +49 30 12345678<br />
+          <strong>Adresse:</strong> Musterstraße 1, 10115 Berlin
+        </p>
+      </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3">
+      <a href="#" class="text-white">Impressum</a> |
+      <a href="#" class="text-white">Datenschutz</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
