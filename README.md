@@ -12,10 +12,10 @@ A responsive website with a table of company CO2 emissions that visitors can sor
 
 ## Features
 
-    - Filter by country, company or industry, one at a time or combined
-    - Sort by any column with a click on the header
-    - Works on desktop, tablet and phone
-    - Switch between left-to-right and right-to-left layout
+- Filter by country, company or industry, one at a time or combined
+- Sort by any column with a click on the header
+- Works on desktop, tablet and phone
+- Switch between left-to-right and right-to-left layout
 
 ## How to run
 
