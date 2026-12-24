@@ -8,6 +8,15 @@ A responsive website with a table of company CO2 emissions that visitors can sor
 
 **What I learned:** How to update a page dynamically with JavaScript, react to user input and avoid common security mistakes.
 
+**Live Site:** https://olibias13.github.io/co2-footprint-fallstudie/ 
+
+## Features
+
+    - Filter by country, company or industry, one at a time or combined
+    - Sort by any column with a click on the header
+    - Works on desktop, tablet and phone
+    - Switch between left-to-right and right-to-left layout
+
 ## How to run
 
 Download the project and open `index.html` in your browser.
