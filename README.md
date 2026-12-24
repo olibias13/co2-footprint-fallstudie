@@ -8,7 +8,7 @@ A responsive website with a table of company CO2 emissions that visitors can sor
 
 **What I learned:** How to update a page dynamically with JavaScript, react to user input and avoid common security mistakes.
 
-**Live Site:** https://olibias13.github.io/co2-footprint-fallstudie/ 
+**Live Site:** https://oliverbias.com/co2-footprint-fallstudie/ 
 
 ## Features
 
