@@ -142,7 +142,7 @@ sortierbareSpalten.forEach((spalte) => {
       }
     });
 
-    renderTable(co2Daten);
+    filterUndRender();
   });
 });
 
